@@ -18,9 +18,9 @@ body {
     min-height: 100vh;
     display: grid;
     place-items: center;
-    padding: 3.2rem 10rem;
+    padding: 2.4rem;
     background: var(--bg);
-    font-family: Vazirmatn, Tahoma, sans-serif;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
     text-align: center;
     overflow: hidden;
 }
@@ -68,7 +68,9 @@ main {
 }
 
 h1 svg {
-    max-height: 15rem;
+    width: 100%;
+    max-width: 15rem;
+    height: auto;
 }
 
 p {
@@ -160,5 +162,12 @@ p {
     to {
         opacity: 1;
         transform: none
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important
     }
 }
