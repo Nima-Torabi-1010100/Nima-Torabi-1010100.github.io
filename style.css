@@ -22,13 +22,16 @@ body {
     background: var(--bg);
     font-family: 'Vazirmatn', Tahoma, sans-serif;
     text-align: center;
+    position: relative;
     overflow: hidden;
 }
 
 body::before,
 body::after {
     content: "";
-    position: absolute;
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
     width: 340px;
     height: 340px;
     border-radius: 50%;
